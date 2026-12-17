@@ -1,0 +1,166 @@
+{
+ "set": "bakery + harbor",
+ "plan": [
+  {
+   "line": 0,
+   "do": "cut",
+   "shot": "medium",
+   "what": "Mateo behind the counter, the gold key on it, the tourist's hand pulling away; push in"
+  },
+  {
+   "line": 0,
+   "do": "glint",
+   "at": "gold"
+  },
+  {
+   "line": 1,
+   "do": "cut",
+   "shot": "close",
+   "what": "Mateo holds the key up to his eye, pleased"
+  },
+  {
+   "line": 2,
+   "do": "cut",
+   "shot": "medium",
+   "what": "buddy by the flour sacks, laughing, talking mouth"
+  },
+  {
+   "line": 3,
+   "do": "cut",
+   "shot": "medium",
+   "what": "the dealer at the window, the key on its hook behind Mateo"
+  },
+  {
+   "line": 3,
+   "do": "punch",
+   "at": "sweats",
+   "what": "fov down 5 on the dealer"
+  },
+  {
+   "line": 3,
+   "do": "sfx",
+   "name": "take_sting",
+   "at": "sweats"
+  },
+  {
+   "line": 4,
+   "do": "cut",
+   "shot": "medium",
+   "what": "three collectors crowd the window waving bills, Mateo behind with the key"
+  },
+  {
+   "line": 4,
+   "do": "glint",
+   "at": "five"
+  },
+  {
+   "line": 5,
+   "do": "cut",
+   "shot": "medium",
+   "what": "Mateo hangs the key back on the hook, calm"
+  },
+  {
+   "line": 6,
+   "do": "cut",
+   "shot": "medium",
+   "what": "buddy pops up from behind the flour sacks, laughing"
+  },
+  {
+   "line": 7,
+   "do": "cut",
+   "shot": "medium",
+   "what": "the velvet suit at the window"
+  },
+  {
+   "line": 7,
+   "do": "punch",
+   "at": "fifty",
+   "what": "push in, glow pulse on the key"
+  },
+  {
+   "line": 7,
+   "do": "glow",
+   "at": "fifty"
+  },
+  {
+   "line": 7,
+   "do": "sfx",
+   "name": "boom",
+   "at": "fifty"
+  },
+  {
+   "line": 8,
+   "do": "cut",
+   "shot": "close",
+   "what": "the key on its hook, glint"
+  },
+  {
+   "line": 8,
+   "do": "glint",
+   "at": "stares"
+  },
+  {
+   "line": 9,
+   "do": "cut",
+   "shot": "medium",
+   "what": "Mateo looks up at the key on its hook, crane down"
+  },
+  {
+   "line": 10,
+   "do": "cut",
+   "shot": "close",
+   "what": "the key's stamp, glint across it"
+  },
+  {
+   "line": 10,
+   "do": "glint",
+   "at": "stamp"
+  },
+  {
+   "line": 10,
+   "do": "sfx",
+   "name": "pluck",
+   "at": "stamp"
+  },
+  {
+   "line": 11,
+   "do": "cut",
+   "shot": "medium",
+   "what": "harbor: buddy on the pier, the key on his fishing line"
+  },
+  {
+   "line": 11,
+   "do": "glint",
+   "at": "fishing"
+  },
+  {
+   "line": 12,
+   "do": "cut",
+   "shot": "close",
+   "what": "the key dangling over the water"
+  },
+  {
+   "line": 13,
+   "do": "cut",
+   "shot": "medium",
+   "what": "buddy dragging a magnet on a rope through the water"
+  },
+  {
+   "line": 13,
+   "do": "punch",
+   "at": "gold",
+   "what": "push in on buddy, deadpan"
+  },
+  {
+   "line": 14,
+   "do": "cut",
+   "shot": "medium",
+   "what": "back at the bakery: same camera as frame 0; the tourist slides a key onto the counter"
+  },
+  {
+   "line": 14,
+   "do": "glint",
+   "at": "payment"
+  }
+ ]
+}

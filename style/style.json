@@ -1,0 +1,19 @@
+{
+  "id": "gilded-cosmos-cutout",
+  "titleEn": "Gilded Cosmos Cutout",
+  "taglineEn": "Gilded miniature worlds with paper-cut depth and flat diagram bands, for any story and niche, in short-form 9:16.",
+  "palette": ["#22379a", "#c8321f", "#3f8f7a", "#d97a8a", "#2a1a10", "#c99a3e", "#efe2c4", "#FF5770", "#364085", "#FFD349"],
+  "bgm": "drone_bed",
+  "beatSeconds": 2.4,
+  "fps": 30,
+  "formats": {
+    "9:16": {"canvas": "1080x1920", "scroll_y": "0.70 * H", "use": "short-form, recomposed with StageCam, never letterboxed"}
+  },
+  "duration": "short form, within 3 minutes (set per video)",
+  "languages": "any; caption fonts cover Filipino text",
+  "tech": ["Python + pycairo", "Gold-leaf squares lit by in-picture light", "Paper-cut multiplane", "Diagram bands", "FFmpeg mix and encode"],
+  "modeDials": ["gilded", "cutout", "cosmos"],
+  "bestForEn": ["Narrated short-form stories", "Comedy skits and family scenes", "Emotional and sympathy stories",
+                "Explainers and reveals", "Fantasy and magic (optional effects module)"],
+  "fonts": {"captions": "IM FELL English", "titles": "Uncial Antiqua", "labels": "DejaVu Sans"}
+}

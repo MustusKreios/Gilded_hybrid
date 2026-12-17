@@ -1,0 +1,59 @@
+{
+ "voice": "af_heart",
+ "speed": 1.12,
+ "lang": "en-us",
+ "lead": 0.15,
+ "tail": 0.4,
+ "lines": [
+  {
+   "who": "narr",
+   "text": "This kid paid for one candy with a single coin, and the store owner almost fainted.",
+   "gap": 0.0
+  },
+  {
+   "who": "narr",
+   "text": "At first, she laughed.",
+   "gap": 0.3
+  },
+  {
+   "who": "nena",
+   "text": "Kid, this isn't even real money!",
+   "gap": 0.15
+  },
+  {
+   "who": "narr",
+   "text": "Then she held it up to the light.",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "It was heavy. It had a king's face on it. And it was older than her grandmother.",
+   "gap": 0.2
+  },
+  {
+   "who": "narr",
+   "text": "So where does a kid get a coin like that?",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "His lola's junk drawer.",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "You see, old gold coins are like old comic books. Nobody wants them, until somebody does.",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "That one coin was worth more than the whole store.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "She offered him the store. He just wanted his candy.",
+   "gap": 0.35
+  }
+ ]
+}

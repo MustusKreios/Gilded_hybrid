@@ -1,0 +1,102 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lang": "en-us",
+ "lead": 0.0,
+ "tail": 0.15,
+ "face": "mateo",
+ "mode": "standard",
+ "ending": "loop",
+ "lines": [
+  {
+   "beat": "hook",
+   "who": "narr",
+   "text": "😮 One bread roll just bought a solid gold key.",
+   "gap": 0.0
+  },
+  {
+   "beat": "context",
+   "who": "narr",
+   "text": "🙂 Mateo the baker thinks it's a shiny paperweight from a tourist.",
+   "gap": 0.15
+  },
+  {
+   "beat": "doubter",
+   "who": "buddy",
+   "text": "😂 You sold breakfast for a brass keychain!",
+   "gap": 0.15
+  },
+  {
+   "beat": "escalation",
+   "who": "narr",
+   "text": "😐 Two days later, an antique dealer spots it. He sweats like he ran a marathon.",
+   "gap": 0.2
+  },
+  {
+   "beat": "escalation",
+   "who": "narr",
+   "text": "😮 Next morning, three collectors wave five hundred dollars each.",
+   "gap": 0.15
+  },
+  {
+   "beat": "escalation",
+   "who": "narr",
+   "text": "😌 Mateo just hangs it back on the hook.",
+   "gap": 0.15
+  },
+  {
+   "beat": "doubter",
+   "who": "buddy",
+   "text": "😂 Still just a keychain, man!",
+   "gap": 0.15
+  },
+  {
+   "beat": "stake",
+   "who": "narr",
+   "text": "😱 By Friday, a man in a velvet suit offers fifty thousand.",
+   "gap": 0.15
+  },
+  {
+   "beat": "escalation",
+   "who": "narr",
+   "text": "He stares at it like it opens Fort Knox.",
+   "gap": 0.1
+  },
+  {
+   "beat": "question",
+   "who": "narr",
+   "text": "🤔 So why is a battered key starting a bidding war?",
+   "gap": 0.15
+  },
+  {
+   "beat": "twist",
+   "who": "narr",
+   "text": "😧 The stamp matches a sunken royal vault.",
+   "gap": 0.4
+  },
+  {
+   "beat": "reveal",
+   "who": "narr",
+   "text": "That weekend, his buddy borrows it. As a fishing weight.",
+   "gap": 0.2
+  },
+  {
+   "beat": "explain",
+   "who": "narr",
+   "text": "Dirty gold looks like dull brass.",
+   "gap": 0.15
+  },
+  {
+   "beat": "ending",
+   "who": "narr",
+   "text": "Now his buddy drags a magnet through the harbor. Gold doesn't stick to magnets.",
+   "gap": 0.15
+  },
+  {
+   "beat": "ending",
+   "who": "narr",
+   "text": "😏 And Mateo? He bites every payment now, 😮 because",
+   "gap": 0.4
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "sr": 24000,
+ "total": 11.508,
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lang": "en-us",
+ "lines": [
+  {
+   "who": "narr",
+   "text": "The boy spun a gold coin on the counter.",
+   "start": 0.15,
+   "end": 2.108,
+   "tagged": "\ud83d\ude36 The boy spun a gold coin on the counter."
+  },
+  {
+   "who": "narr",
+   "text": "Nena watched it go round. And round. And round.",
+   "start": 2.458,
+   "end": 5.304,
+   "tagged": "\ud83e\udd14 Nena watched it go round. \ud83d\ude2e And round. \ud83d\ude27 And round."
+  },
+  {
+   "who": "nena",
+   "text": "Stop that. I feel funny.",
+   "start": 5.604,
+   "end": 7.246,
+   "tagged": "\ud83d\ude24 Stop that. I feel funny."
+  },
+  {
+   "who": "narr",
+   "text": "Too late.",
+   "start": 7.696,
+   "end": 8.347,
+   "tagged": "\ud83d\ude35\u200d\ud83d\udcab Too late."
+  },
+  {
+   "who": "narr",
+   "text": "The boy laughed. Nena did not.",
+   "start": 8.947,
+   "end": 10.908,
+   "tagged": "@boy\ud83d\ude02 The boy laughed. \ud83d\ude20 Nena did not."
+  }
+ ]
+}

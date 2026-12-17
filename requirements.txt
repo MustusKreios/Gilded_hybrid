@@ -1,0 +1,12 @@
+pycairo>=1.20
+numpy>=1.22
+Pillow>=9.0
+moderngl>=5.8
+glcontext>=2.5
+# also needed on the system: FFmpeg (ffmpeg + ffprobe on PATH)
+# Linux without a screen (servers, Modal) also needs EGL: apt install libegl1 libegl-mesa0 libgl1-mesa-dri
+# narration and word timings (Kokoro TTS, runs offline)
+kokoro-onnx>=0.4
+soundfile>=0.12
+# Kokoro also needs two model files (about 330 MB) in models/kokoro/ - see README step 6
+# optional: scipy (faster filters in hybrid/sound.py; without it the mix still works, just slower)

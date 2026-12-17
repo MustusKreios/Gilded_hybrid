@@ -1,0 +1,26 @@
+# renders and drafts (out/ is kept empty in the repository so renders have a place to go)
+out/*
+!out/.gitkeep
+renders/
+*.mp4
+*.mov
+*.ass
+!docs/*.jpg
+
+# generated voice output for new stories (the examples' voice files are kept)
+stories/*/voice_*.wav
+*.tmp.mp4
+
+# model weights (download them, see README step 6)
+models/kokoro/*.onnx
+models/kokoro/*.bin
+*.onnx
+
+# Python and tool caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "lang": "en-us",
+ "lead": 0.15,
+ "tail": 0.6,
+ "face": "nena",
+ "lines": [
+  {"who": "narr", "text": "😶 The boy spun a gold coin on the counter.", "gap": 0.0},
+  {"who": "narr", "text": "🤔 Nena watched it go round. 😮 And round. 😧 And round.", "gap": 0.35},
+  {"who": "nena", "text": "😤 Stop that. I feel funny.", "gap": 0.3},
+  {"who": "narr", "text": "😵‍💫 Too late.", "gap": 0.45},
+  {"who": "narr", "text": "@boy😂 The boy laughed. 😠 Nena did not.", "gap": 0.6}
+ ]
+}
