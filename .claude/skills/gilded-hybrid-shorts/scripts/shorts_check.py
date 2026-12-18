@@ -10,7 +10,8 @@ It measures; it never edits anything.
 --cuts   frame numbers where the scene cuts (the scene's CUTS list), 30 fps unless --fps
 --cues   seconds of other visual or sound resets (glint sweeps, prop entrances, stings, whooshes)
 --turn   seconds where the twist line starts, to report its position
---ending loop | bridge | button  (button = the callback line with the closing glow under it)
+--ending loop | bridge | button | payoff  (button = the callback line with the closing glow under it;
+         payoff = an ironic last line that ends on its last word, no dim)
 --kit    folder that holds hybrid/captions.py, to print the first caption chunks exactly as burned
 
 Each line prints PASS, WARN or FAIL. Any FAIL makes the verdict DUMP.
@@ -59,7 +60,7 @@ def luma(video):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('story'); ap.add_argument('--video')
     ap.add_argument('--cuts', default=''); ap.add_argument('--cues', default=''); ap.add_argument('--fps', type=float, default=30)
-    ap.add_argument('--turn', type=float); ap.add_argument('--ending', choices=['loop', 'bridge', 'button'], default='loop')
+    ap.add_argument('--turn', type=float); ap.add_argument('--ending', choices=['loop', 'bridge', 'button', 'payoff'], default='loop')
     ap.add_argument('--kit'); ap.add_argument('--night', action='store_true', help='luma floor 90 instead of 105')
     a = ap.parse_args()
     L = json.load(open(os.path.join(a.story, 'lines.json'), encoding='utf-8-sig'))

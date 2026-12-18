@@ -3,6 +3,10 @@
 ## Raw story
 <paste exactly as the user gave it>
 
+## Facts (true stories only)
+- <fact>: <source> (one a line; every number, name and date in the lines traces to one of these)
+- <detail made up for the telling>: dramatised
+
 ## Audit
 - Logline: <who, the gold object, the anomaly, the twist, in one sentence>
 - Gold object: <one>
@@ -13,7 +17,7 @@
 - Assumptions: <anything decided without the user>
 
 ## Mode and ending
-<micro | standard | extended>, <loop | bridge | button>, estimated <s>, <words> words
+<micro | standard | extended>, <loop | bridge | button | payoff>, estimated <s>, <words> words
 
 ## Beat sheet
 | # | Beat | Line | Est. start | % |

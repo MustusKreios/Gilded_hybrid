@@ -26,6 +26,7 @@ Write the audit into `stories/<name>/script.md` (template: `references/script_te
 - **Characters**, at most 4 speaking or reacting standees, plus walk-ons. Give each a one-word look note.
 - **Sets**, at most 2 for STANDARD (each new set costs a build); reuse the kit's demo sets where they fit.
 - **Facts a sharp viewer will check** (gold is not magnetic; a timeline that holds; a price that is believable). Fix the story or make the joke plain in the line.
+- **True stories: a fact block with sources.** When the story is real (a person, a place, a date), write a `Facts` list at the top of `script.md`: one fact a line, each with where it came from ("Broughton Suspension Bridge, 12 April 1831, 74 men marching four across: Wikipedia, Broughton Suspension Bridge"). Every number, name and date in `lines.json` must trace to one fact line. Anything you invent for the telling (a whistle, a joke, an inner thought) is marked `dramatised` in the list, so it never reads as a claim.
 - **Cuts:** every detail that does not raise a number, add a doubter, or set up the twist goes.
 
 ## 2. Mode and word budget
@@ -44,18 +45,21 @@ Pick the shortest mode the story fits. Never pad.
 
 | Beat tag | Where | Rule |
 |---|---|---|
-| `hook` | 0% | 8 to 16 words, all spoken by 3 s. The **first caption chunk (first 3 to 4 words) carries the anomaly** on mute: start on the object, number or verb, never "A", "The", "So", "Wait", "Imagine", "Did you". Present tense. |
-| `context` | 5 to 12% | One clause of setup while the story moves. Names the hero. |
-| `doubter` | 12 to 20% | A character mocks the gold object, in a quoted line of 10 words or fewer. Brings a second face. A second doubter mid-story is a good cheap reset. |
+| `hook` | 0% | 8 to 16 words, all spoken by 3 s. The **first caption chunk (first 3 to 4 words) carries the anomaly** on mute: start on the object, number or verb, never "A", "The", "So", "Wait", "Imagine", "Did you". A paradox stated as plain fact, no setup, in one of three shapes: someone did something that sounds dumb or impossible, with stakes ("Seventy-four soldiers knocked down an iron bridge just by walking across it."); "If you X, you'd Y"; "X is illegal, yet ...". Present tense, except that a true story may state its real outcome in the past tense (proof first) before the telling switches to the present. |
+| `context` | 5 to 12% | One clause of setup while the story moves. Names the hero. Open on when and where, in the present tense, with one concrete detail ("It's 1831, and the brand new bridge is the pride of the whole town."). |
+| `doubter` | 12 to 20% | A character mocks the gold object, in a quoted line of 10 words or fewer. Brings a second face. A second doubter mid-story is a good cheap reset. When nobody in the story would mock it (a crowd, a true event), use an expectation flip instead and tag it `doubter`: "A normal person would slow down, but these guys think it's hilarious." One or two per video. |
 | `escalation` | 15 to 45% | Two to four time jumps ("Two days later", "Next morning"), each raising one number. One every 5 to 12 s. |
 | `stake` | 45 to 60% | The biggest number, the scariest consequence. Gets a punch-in, a glow and a boom in the shot plan. |
+| `echo` | optional, right after the stake | A mirrored pair: two short lines with the same ending and opposite openers ("Luckily, the river was only two feet deep." / "Unluckily, the river was only two feet deep."). Gap 0.2 to 0.25 between them; the second gets a face change or punch-in. Kokoro can't change its delivery, so the joke comes from the words. At most one pair per video. |
 | `question` | just after the stake | The viewer's own question, asked by the narrator. |
 | `twist` | 60 to 78% | The reveal that recasts the object. Gap 0.35 to 0.45 before it. |
-| `reveal` / `explain` | after the twist | One plain explanation with an everyday comparison. No lecture. |
+| `reveal` / `explain` | after the twist | One plain explanation with an everyday comparison, in at most three lines. Open it with the pivot "You see," and give the comparison as a question the viewer has lived ("Ever pushed a kid on a swing?"); then one line that maps it back onto the story ("Seventy-four men stepping together were pushing that bridge like a swing."). When the real reason is itself the surprise, the "You see," line is the `twist` and sits in the 60 to 78% window. No lecture. |
 | `rehook` | extended mode only, 0:25 to 0:35 | A new set or a new standee. |
 | `ending` | last 10 to 15% | Exactly one ending (section 5). |
 
 Micro mode compresses this to hook, doubter, two escalations, question, twist plus loop.
+
+A true story told at the reference channel's pace (about 3.7 words a second, 200 to 220 words for 55 s) is too long for Kokoro: at speed 1.08 it reads about 3 words a second, so the same story needs 150 to 170 words for standard mode. Cut setting and repeat words, never the hook, the stake, the twist or the payoff.
 
 ## 4. Write `lines.json`
 
@@ -76,6 +80,7 @@ Rules (the lint checks every one):
 - Numbers as words ("five hundred dollars"), because the captions burn the text as written.
 - Active voice, 6th to 8th grade words, a light joke or comparison about every 10 s.
 - **Emoji faces** go at the start of a line or right before the word where the face changes (`😮 One bread roll...`, `...every payment now, 😮 because`). Only faces from the kit's map (`gcc.emoji`); `@name😮` sets another character's face. The hero's frame-0 face must read on a medium or close shot.
+- Every line has a picture: write each line so the set and the standees can show it literally (the boots on the planks, the bolt snapping). If a line cannot be shown, cut it or give it a prop.
 - Banned: "stop scrolling", "wait till the end", "follow for more", "like and subscribe", "so basically", "and then", "so yeah", any recap, any "Part 1".
 
 ## 5. Endings: pick one, write it exactly
@@ -83,6 +88,7 @@ Rules (the lint checks every one):
 - **loop (default):** the last line runs grammatically into the hook and ends without a full stop (`...he bites every payment now, because` then `One bread roll just bought a solid gold key.`). In the shot plan, the last shot's final camera key equals frame 0's, with the gold object, the standees and the faces in their frame-0 state. Sound: `music_end = total + 1`. No dim.
 - **bridge:** only when a Part 2 or linked video exists. Pay the promise, then one 1 to 3 s line pointing on.
 - **button:** a callback to the hook with the closing glow under the last 2 to 4 words; use only when a loop would bend the wording.
+- **payoff:** for true stories and "why" stories. The last line states what still holds today because of the story, as an irony against the hook ("So now, the best drilled soldiers in the world cross every bridge like a crowd of tourists."). Short, ends on its last word with a full stop, no dim, `tail` 0.1 to 0.2. A rule or result line may come just before it ("Nobody died, but the army made a rule: never cross a bridge in step."). Where the wording allows, end the payoff on "because" and loop it into the hook instead; that keeps the loop's replay value.
 
 ## 6. Write `shots.json`
 
@@ -97,6 +103,7 @@ One entry per planned reset, tied to a line and a word (full format in `scripts/
 ```
 
 - A reset at least every 2 to 4 s, never over 4 s: cuts, punch-ins, cranes, glints, glows, entrances, and emoji face changes on a medium or close shot all count.
+- Each entry's `what` names the prop or action that shows that line's words literally; the reference channel illustrates every sentence, and props carry the jokes.
 - Frame 0 is a medium or close shot with the gold object, a reacting face and room for the first caption.
 - Never put a face change on a wide shot; it will not read.
 - Sound cue names come from `hybrid/sound.py`: whoosh, take_sting, shimmer, pluck, boom, coin_drop, tick, crinkle.

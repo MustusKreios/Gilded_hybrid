@@ -63,7 +63,7 @@ Frame 0 is the thumbnail in the Shorts feed. It must read muted in under 1 secon
 6. **Hook text = the first caption chunk.** The captions show the first 1 to 3 spoken words from 0:00. Write the hook so its first 2 to 3 words carry the anomaly alone: "ONE BREAD ROLL", "FIFTY THOUSAND DOLLARS". "A SLEEPY BAKER" fails the mute test. Optional: a painted sign card in the set with 2 to 5 words (`painted_card`), kept in the hook-text band (section 5).
 7. **Mute test.** Render a contact sheet of frames 0, 15, 45 and 90 at `HYB_SS=1`, captions burned, and look at it with no sound. A stranger must see what is wrong.
 
-Hook line: 8 to 16 words, spoken by 3 s, at least 7 words said by 0:03. Paradox, proof-first or in-media-res. Never "stop scrolling", "wait till the end", a greeting or the series name.
+Hook line: 8 to 16 words, spoken by 3 s, at least 7 words said by 0:03. Paradox, proof-first or in-media-res. A true story may state its real outcome in the past tense as proof first, then tell it in the present. Never "stop scrolling", "wait till the end", a greeting or the series name.
 
 ## 4. Reset cadence with the kit
 
@@ -108,6 +108,8 @@ Never set captions below `--pos 0.74`. Captions are at most 3 words, one line, g
 - Show, don't over-narrate: the set and the standees carry the action; the narration carries the stakes, the irony, the number.
 - A light joke or exaggerated comparison about every 10 s (from the gilded-hybrid story shape).
 - Check facts a sharp viewer will comment on (gold is not magnetic; the timeline holds). A wrong fact reads as a mistake unless the line makes the joke plain.
+- Two cheap word devices that suit Kokoro's even delivery: an expectation flip ("A normal person would slow down, but these guys think it's hilarious.") and one mirrored pair after the stake ("Luckily, ... / Unluckily, ..." with the same ending).
+- Open the real reason with "You see," and an everyday question the viewer has lived ("Ever pushed a kid on a swing?"), then map it back onto the story in one line.
 - No verbal recap, no "so basically", no "and then".
 
 ## 7. Duration modes mapped to the Gilded Hybrid story shape
@@ -148,6 +150,10 @@ The Gilded closing dim, a music fade and the caption hold are all "the video is 
 - Use only when a loop would bend the wording. The last line calls back to the hook.
 - The dim starts under the final 2 to 4 words (at least 0.6 s before the last word ends) and the glow peaks on the final word; the cut lands within 0.3 s. Never a dim, a fade or a held frame after the words.
 - Expect lower APV than a loop; prefer A for cold discovery.
+
+**D. Ironic payoff (true stories and "why" stories).**
+- The last line states what still holds today because of the story, as an irony against the hook, and the video ends on its last word.
+- `tail` 0.1 to 0.2, no dim, no held frame. Where the wording allows, end it on "because" and loop into the hook (ending A) instead.
 
 Never: "follow for more", "like and subscribe", "so yeah", a recap, a slowed last line.
 

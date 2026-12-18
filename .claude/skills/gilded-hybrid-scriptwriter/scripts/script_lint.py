@@ -6,8 +6,8 @@ BEFORE any voice is made, from word counts and an estimated Kokoro clock. It mea
 
 lines.json is the kit's normal file, with two optional keys the voice step ignores:
   top level  "mode":   "micro" | "standard" | "extended"   (else picked from the estimated length)
-             "ending": "loop" | "bridge" | "button"          (else --ending, default loop)
-  each line  "beat":   hook | context | doubter | escalation | stake | question | twist | reveal | explain |
+             "ending": "loop" | "bridge" | "button" | "payoff" (else --ending, default loop)
+  each line  "beat":   hook | context | doubter | escalation | stake | echo | question | twist | reveal | explain |
                        rehook | ending   (one per line; see the skill's beat sheet)
 
 After the voice exists, grade the real clock with the playbook's shorts_check.py instead; this lint only
@@ -17,7 +17,7 @@ import argparse, json, os, re, sys
 
 EMO = re.compile(r'(?:@(?P<who>[A-Za-z_][\w-]*))?(?P<e>[\U0001F000-\U0001FAFF\u2600-\u27BF][\U0001F000-\U0001FAFF\u2600-\u27BF\u200d\ufe0e\ufe0f]*)')
 FACES_FALLBACK = set('🙂 😄 😂 🥰 😌 😊 😢 😭 🥺 😣 😔 😠 😤 🤢 😮 😱 😨 😰 😳 😧 🤔 😏 😼 😐 😶 😴 💪 🤩 😵‍💫 😵'.split())
-BEATS = ['hook', 'context', 'doubter', 'escalation', 'stake', 'question', 'twist', 'reveal', 'explain', 'rehook', 'ending']
+BEATS = ['hook', 'context', 'doubter', 'escalation', 'stake', 'echo', 'question', 'twist', 'reveal', 'explain', 'rehook', 'ending']
 BANNED = ['stop scrolling', 'wait till the end', 'wait until the end', 'follow for more', 'like and subscribe', 'so basically',
           'and then', 'so yeah', 'in conclusion', 'in this video', 'hey guys', 'today we', 'let me tell you', 'part 1', 'part one']
 WEAK_OPEN = {'a', 'an', 'the', 'this', 'so', 'wait', 'hey', 'today', 'once', 'there', 'did', 'have', 'ever', 'imagine', 'meet'}
@@ -70,7 +70,7 @@ def mode_of(d):
     return 'micro' if d <= 35.5 else 'standard' if d <= 60.5 else 'extended' if d <= 180 else 'too long'
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('story'); ap.add_argument('--ending', choices=['loop', 'bridge', 'button'])
+    ap = argparse.ArgumentParser(); ap.add_argument('story'); ap.add_argument('--ending', choices=['loop', 'bridge', 'button', 'payoff'])
     ap.add_argument('--kit', help='kit folder (for the exact emoji face map)'); a = ap.parse_args()
     cfg = json.load(open(os.path.join(a.story, 'lines.json'), encoding='utf-8-sig'))
     raw = open(os.path.join(a.story, 'lines.json'), 'rb').read(3)
@@ -88,7 +88,7 @@ def main():
     lead, speed, tail = cfg.get('lead', 0.15), cfg.get('speed', 1.0), cfg.get('tail', 0.4)
     mark(lead <= 0.02, lead <= 0.08, 'lead', f'{lead} (set 0.0: first syllable at 0:00)')
     mark(1.06 <= speed <= 1.10, 1.04 <= speed <= 1.12, 'speed', f'{speed} (1.06 to 1.10, start at 1.08)')
-    tmax = 0.2 if ending == 'loop' else 0.25
+    tmax = 0.2 if ending in ('loop', 'payoff') else 0.25
     mark(0.1 <= tail <= tmax, tail <= 0.3, 'tail', f'{tail} (0.1 to {tmax} for a {ending} ending)')
     tw = next((i for i, b in enumerate(beats) if b == 'twist'), None)
     bad_gaps = []
@@ -178,6 +178,10 @@ def main():
         seam = last.rstrip() + ' ' + texts[0][0].lower() + texts[0][1:]
         runs = not re.search(r'[.!?]$', last.strip())
         mark(runs, False, 'Loop seam', f'"...{seam[-90:]}" (the last line must run into the hook as one sentence; read it aloud)')
+    elif ending == 'payoff':
+        nw = len(words_of(last))
+        ok = bool(re.search(r'[.!]$', last.strip())) and nw <= 18
+        mark(ok, nw <= 22, 'Payoff', f'"{last}" ({nw} words; a short ironic line about what still holds today, ending on its last word)')
     elif ending == 'bridge':
         ok = re.search(r'related video|full story|part two|part 2|next video', last.lower())
         mark(bool(ok), True, 'Bridge', f'"{last}" (1 to 3 s, points at the Related Video)')
@@ -185,6 +189,16 @@ def main():
         hookw = {w.lower() for w in words_of(texts[0]) if len(w) > 3}
         back = hookw & {w.lower() for w in words_of(last)}
         mark(bool(back), True, 'Callback', f'last line shares {sorted(back) or "no word"} with the hook')
+
+    # -- echo pair and pivot (optional devices)
+    ei = [i for i, b in enumerate(beats) if b == 'echo']
+    if ei:
+        tail4 = lambda t: [w.lower() for w in words_of(t)][-4:]
+        pairs_ok = len(ei) == 2 and ei[1] == ei[0] + 1 and tail4(texts[ei[0]]) == tail4(texts[ei[1]])
+        mark(pairs_ok, len(ei) == 2, 'Echo pair', f'lines {ei} (two lines in a row with the same ending, opposite openers)')
+    exp = [i for i, b in enumerate(beats) if b in ('twist', 'reveal', 'explain')]
+    if exp and not any(texts[i].lower().startswith('you see') for i in exp):
+        info('Pivot', 'no explanation line opens with "You see," (the reference opens the real reason that way in 14 of 20 videos)')
 
     # -- shot plan, if written
     sp = os.path.join(a.story, 'shots.json')
